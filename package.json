@@ -44,7 +44,7 @@
     "@rollup/plugin-node-resolve": "^15.2.3",
     "@rollup/plugin-replace": "^5.0.5",
     "@rollup/plugin-terser": "^1.0.2",
-    "del": "^6.0.0",
+    "del": "^9.0.1",
     "eslint": "^9.17.0",
     "gulp": "^5.0.0",
     "gulp-append-prepend": "^1.0.9",
